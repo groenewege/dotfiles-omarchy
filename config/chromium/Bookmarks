@@ -1,5 +1,5 @@
 {
-   "checksum": "ac56d104395c762c76b519e84c75b8a7",
+   "checksum": "9448b290e66f6b7987595eaf81ba4b69",
    "roots": {
       "bookmark_bar": {
          "children": [ {
@@ -15,7 +15,7 @@
             "url": "http://localhost:8025/"
          }, {
             "date_added": "13436224043567249",
-            "date_last_used": "13436572404146828",
+            "date_last_used": "13441503110766662",
             "guid": "01728211-2c45-496c-a614-f2573d432705",
             "id": "7",
             "meta_info": {
@@ -48,7 +48,7 @@
             "url": "https://groenewege.mite.de/"
          }, {
             "date_added": "13436576437237070",
-            "date_last_used": "0",
+            "date_last_used": "13441501610118582",
             "guid": "b46038d6-3147-4d60-9a75-3c2f76c00332",
             "id": "12",
             "meta_info": {
@@ -59,7 +59,7 @@
             "url": "https://mail.google.com/mail/u/0/#inbox"
          }, {
             "date_added": "13436576498272424",
-            "date_last_used": "0",
+            "date_last_used": "13436720651067620",
             "guid": "d2dc55e1-2159-4fa7-a082-8c6a92336bb5",
             "id": "14",
             "meta_info": {
@@ -68,10 +68,29 @@
             "name": "Notion",
             "type": "url",
             "url": "https://app.notion.com/p/groenewege/Dashboard-72a8c92384844c5e9cae70926b439118"
+         }, {
+            "date_added": "13436805914590707",
+            "date_last_used": "13441503501348102",
+            "guid": "c717aaa6-5753-4973-9f05-ff6e9b2c3ce4",
+            "id": "16",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Omarchy",
+            "type": "url",
+            "url": "https://omarchy.org/manual/"
+         }, {
+            "date_added": "13436812904071671",
+            "date_last_used": "0",
+            "guid": "05e26ad2-3029-40e8-8f3e-a2024e1002b9",
+            "id": "18",
+            "name": " + ",
+            "type": "url",
+            "url": "javascript:q=location.href;if(document.getSelection){d=document.getSelection();}else{d='';};p=document.title;void(open('https://pinboard.in/add?url=%27+encodeURIComponent(q)+%27&description=%27+encodeURIComponent(d)+%27&title=%27+encodeURIComponent(p),%27Pinboard%27,%27toolbar=no,width=700,height=350%27));"
          } ],
          "date_added": "13436147417778424",
          "date_last_used": "0",
-         "date_modified": "13436576498272424",
+         "date_modified": "13436812904071671",
          "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
          "id": "1",
          "name": "Bookmarks bar",
