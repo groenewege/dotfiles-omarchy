@@ -3,8 +3,8 @@
 # (from the dotfiles-ai repo), Claude plugins, Codex config, Lerd's MCP server,
 # herdr plugins and agent integrations, T3 Code (app and settings).
 #
-# claude, codex and gh are Omarchy's mise stubs: the first call installs the
-# real tool, and `omarchy-update` keeps it up to date.
+# claude, codex and gh come with Omarchy (claude-code, openai-codex and
+# github-cli), and `omarchy-update` keeps them up to date.
 set -euo pipefail
 source "$DOTFILES/lib/common.sh"
 
@@ -28,9 +28,7 @@ else
   ok "Codex config created from template"
 fi
 
-# Claude Code plugins and Codex MCP servers. The first call installs Claude
-# Code itself (mise stub).
-claude --version >/dev/null
+# Claude Code plugins and Codex MCP servers.
 "$AI_DIR/plugins.sh"
 
 # Lerd's MCP server (sites, services, databases, logs, workers) and its skill,

@@ -36,7 +36,7 @@ check what the code actually does.
   - the Nord theme
   - Zed as editor
   - Lerd as the only PHP 8.3 and MySQL environment
-  - Omarchy's mise stubs for `claude`, `codex` and `gh`
+  - Omarchy's packages for `claude`, `codex` and `gh`
   - my aliases, including `c` and `t` overriding Omarchy's
 - `php artisan migrate:fresh --seed` in `setup-project` is intentional. Only
   check that it can never reach anything but Lerd's local database.

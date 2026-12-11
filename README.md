@@ -15,10 +15,10 @@ settings on top, so `omarchy-update` keeps working and the repo stays small.
 | Prompt | Omarchy's starship prompt + PHP version, command duration, exit code, ahead/behind |
 | Terminal | foot (Omarchy default, Super+Return) and Ghostty (Super+Alt+Return) |
 | Theme | Nord, set once (pick another from the Omarchy menu any time) |
-| Keyboard / trackpad | French Mac AZERTY (also on the login screen), natural scrolling |
+| Keyboard / trackpad | French Mac AZERTY, natural scrolling |
 | Editor | Zed, installed through Omarchy (omazed keeps its theme in sync) |
 | PHP / MySQL | [Lerd](https://lerd.sh): PHP 8.3, MySQL, `http://<project>.test` for every folder in `~/Sites` (HTTPS with `lerd secure`) |
-| AI | Claude Code, Codex (Omarchy's auto-updating stubs), my skills, commands and plugins from [dotfiles-ai](https://github.com/groenewege/dotfiles-ai) (shared with the Mac), herdr + herdr-plus, worktrunk, T3 Code |
+| AI | Claude Code, Codex (Omarchy's packages), my skills, commands and plugins from [dotfiles-ai](https://github.com/groenewege/dotfiles-ai) (shared with the Mac), herdr + herdr-plus, worktrunk, T3 Code |
 | Apps | 1Password, Gmail, Notion, Pinboard, GitHub, Mite and Mailpit (Lerd's mail catcher) web apps; HEY, Basecamp, Google Photos, Google Messages and X removed, as are OBS Studio and Kdenlive |
 | Browser | Chromium bookmarks kept in the repo (Chromium has no sync of its own) |
 | Git / SSH | ed25519 key, GitHub over SSH, signed commits; server list in a private file |
@@ -113,7 +113,7 @@ scripts/
   05-hardware.sh           model-specific fixes (16" MacBook Pro 2019: screen on the Intel GPU)
   10-packages.sh           install pacman.txt and aur.txt
   20-cleanup.sh            remove webapps-remove.txt and remove.txt
-  30-desktop.sh            Zed, 1Password, web apps, Gmail as mailto handler, Chromium bookmarks, login screen keyboard, theme
+  30-desktop.sh            Zed, 1Password, web apps, Gmail as mailto handler, Chromium bookmarks, theme
   40-link.sh               stow everything in stow/, hook into Omarchy-owned files
   50-dev.sh                Lerd, PHP 8.3, MySQL, park ~/Sites, global Composer tools
   60-ai.sh                 dotfiles-ai (instructions, skills, commands, Claude plugins), Codex config, Lerd MCP, herdr plugin + integrations, T3 Code
@@ -122,7 +122,6 @@ scripts/
 stow/<package>/            files laid out as in $HOME, symlinked with GNU stow
 config/herdr.toml          block appended to Omarchy's herdr config
 config/remote-access/      sshd and lid settings, public keys allowed to log in (remote-access step)
-config/sddm/               login screen (SDDM) keyboard layout, copied to /etc
 config/chromium/Bookmarks  Chromium bookmarks (the desktop step restores or saves them)
 config/macbook-pro-16/     boot option, udev rules and Hyprland GPU settings for MacBookPro16,1
 templates/                 files copied once instead of linked, and examples
@@ -150,12 +149,10 @@ signing with `~/.ssh/id_ed25519`, which `ssh-github` creates.
      (Omarchy only puts commented examples in them).
    - On the 16" MacBook Pro, `~/.config/hypr/monitors.lua` gets a marked block
      from `config/macbook-pro-16/monitors.lua` (the `hardware` step).
-   - The login screen: SDDM runs its own Hyprland with Omarchy's
-     `/usr/share/sddm/hyprland.lua`, which sets no keyboard layout. The
-     `desktop` step copies `config/sddm/hyprland.lua` (Omarchy's file plus our
-     layout) to `/etc/sddm/` and points SDDM at it with
-     `/etc/sddm.conf.d/20-dotfiles-keyboard.conf`. Change the layout in both
-     `input.lua` and that file.
+   - The login screen (greetd, since Omarchy 4.6) and the disk unlock prompt
+     are left to Omarchy: they type the password in the layout of
+     `/etc/vconsole.conf` (French PC AZERTY, with US a click away), not Mac
+     AZERTY.
 
    Installers (Lerd, worktrunk…) also append to `~/.bashrc`. That is fine:
    those lines stay on this machine and don't end up in the repo.

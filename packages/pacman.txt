@@ -2,7 +2,7 @@
 # One package per line; '#' starts a comment. Already-installed packages are skipped.
 #
 # Omarchy already ships: starship zoxide fzf bat eza ripgrep fd jq btop lazygit
-# mise docker chromium herdr (and claude/codex/gh as auto-installing mise stubs).
+# mise docker chromium herdr claude-code openai-codex github-cli.
 
 # Dotfiles
 stow

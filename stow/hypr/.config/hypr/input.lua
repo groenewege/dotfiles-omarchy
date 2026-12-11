@@ -58,7 +58,7 @@
 
 -- French Apple (Macintosh) AZERTY layout for the MacBook keyboard, and
 -- macOS-style (natural) scrolling on the trackpad.
--- The login screen gets the same layout from config/sddm/hyprland.lua.
+-- The login screen and disk unlock prompt use Omarchy's /etc/vconsole.conf instead.
 hl.config({
   input = {
     kb_layout = "fr",
